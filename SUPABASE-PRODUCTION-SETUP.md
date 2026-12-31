@@ -14,7 +14,7 @@ Dashboard: https://supabase.com/dashboard/project/lvooxyzuahgphimdygrh
 - Browser code contains only the publishable key, never a service-role key.
 
 ## First admin login — no manual invitation
-1. Deploy the site to its final HTTPS domain.
+1. The production domain is https://www.t-healthcare.co.za (the apex https://t-healthcare.co.za redirects to www). The active Vercel project is t-healthcare, connected to silvermatambo-lgtm/t-healthcare.
 2. Open portal.html and expand First-time administrator setup.
 3. Create a strong password of at least 12 characters.
 4. Confirm the verification email delivered to info@t-healthcare.co.za.
@@ -23,7 +23,7 @@ Dashboard: https://supabase.com/dashboard/project/lvooxyzuahgphimdygrh
 Email verification is still required to prove mailbox ownership; it is not a manual dashboard invitation. Do not disable email confirmation. If the project cannot send mail to this address, configure a trusted SMTP sender in Supabase Auth.
 
 ## Vercel
-Set Supabase Authentication → URL Configuration Site URL to the final HTTPS domain and add https://YOUR-DOMAIN/portal.html to allowed redirect URLs. Deploy the repository root with Framework Preset Other. The project URL and publishable key are in supabase-config.js.
+Set Supabase Authentication → URL Configuration Site URL to the final HTTPS domain and add https://www.t-healthcare.co.za/portal.html to allowed redirect URLs. Deploy the repository root with Framework Preset Other. The project URL and publishable key are in supabase-config.js.
 
 ## Security / readiness
 RLS is enabled on all nine public tables and the latest Supabase security check reported no findings. This portal is an initial practice-management interface, not a certified electronic medical record system. Before storing identifiable health data, complete the practice's POPIA assessment, lawful-processing review, retention and backup procedures, and an independent clinical/security review. This build does not certify regulatory compliance.
