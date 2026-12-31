@@ -4,22 +4,22 @@ Production website: https://www.t-healthcare.co.za
 Administrator portal: https://www.t-healthcare.co.za/portal.html  
 Administrator email: info@t-healthcare.co.za
 
-## First-time account setup
+## First-time administrator activation
 1. Open the Administrator portal using the link above.
-2. Expand **First-time administrator setup**.
-3. Use the authorised email shown on screen: info@t-healthcare.co.za.
-4. Create a strong password of at least 12 characters and keep it private.
-5. Submit the form, then open the verification email sent to info@t-healthcare.co.za.
-6. Complete email verification. Return to the portal and sign in with the same email and password.
+2. Expand **First-time administrator activation**.
+3. Enter the one-time activation code supplied separately by WebDevPro.
+4. Create a strong private password of at least 12 characters.
+5. Select **Activate administrator and sign in**. The portal creates the authorised account and signs you in automatically.
+6. Keep your password private. The activation code is single-use and expires after 14 days. Do not share either credential.
 
-Only info@t-healthcare.co.za is authorised. Other email addresses cannot register as administrators. Do not share the password or verification link.
+No verification email is sent. The activation code is only for the initial administrator account. The portal accepts only info@t-healthcare.co.za as its administrator identity; direct public account creation is blocked.
 
-## Important one-time Supabase setting
-Before first registration, the Supabase project's Authentication → URL Configuration must have:
-- Site URL: https://www.t-healthcare.co.za
-- Allowed Redirect URL: https://www.t-healthcare.co.za/portal.html
+If the activation code expires, has already been used, or activation fails, contact WebDevPro for assistance. Do not send your password to anyone.
 
-Keep email confirmation enabled. If the verification message does not arrive, the project needs a working custom SMTP sender configured in Supabase Auth.
+## Signing in after activation
+1. Open https://www.t-healthcare.co.za/portal.html.
+2. Enter info@t-healthcare.co.za and your private password.
+3. Select **Sign in**. Use **Sign out** when finished, especially on a shared computer.
 
 ## Using the dashboard
 - **Overview:** quick counts for patients, appointments, outstanding sales and low stock.
@@ -29,8 +29,6 @@ Keep email confirmation enabled. If the verification message does not arrive, th
 - **Medications:** record medication information linked to a patient.
 - **Stock:** add stock items, prices and quantities.
 - **Sales:** record sales, payment method and whether payment has been received.
-
-Use **Sign out** when finished, especially on a shared computer. Enter only information the practice is authorised to collect and protect.
 
 ## File uploads
 The current portal is a records-entry dashboard. It does not yet include a file/image/document upload area. Do not expect to upload scans, prescriptions or other attachments through the current dashboard.
